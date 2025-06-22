@@ -223,3 +223,25 @@
 10.2. To prevent frustration or distraction, limit unnecessary motion by reducing degrees of freedom. For instance, when performing a 2D task using a 3D controller, constrain the interaction to a single plane or axis to improve effectiveness.
 
 10.3. There is no best solution for VR interaction. The most effective technique depends on the task. It is important to assess the requirements and choose suitable or hybrid methods, such as combining in-air controllers for selection with voice commands for text input.
+
+## References
+
+[1] S. Alves, A. Callado, and P. Juca, “Evaluation of Graphical User Interfaces Guidelines for Virtual Reality Games,” in 2020 19th Brazilian Symposium on Computer Games and Digital Entertainment (SBGames), Recife, Brazil: IEEE, Nov. 2020, pp. 71–79. doi: 10.1109/SBGames51465.2020.00020.
+
+[2] M. LaRocco, “Developing the ‘best practices’ of virtual reality design: industry standards at the frontier of emerging media,” J. Vis. Cult., vol. 19, no. 1, pp. 96–111, Apr. 2020, doi: 10.1177/1470412920906255.
+
+[3] D. Regazzoni, C. Rizzi, and A. Vitali, “Virtual Reality Applications: Guidelines to Design Natural User Interface,” in Volume 1B: 38th Computers and Information in Engineering Conference, Quebec City, Quebec, Canada: American Society of Mechanical Engineers, Aug. 2018, p. V01BT02A029. doi: 10.1115/DETC2018-85867.
+
+[4] B. Hari Chandana, N. Shaik, and P. Chitralingappa, “Exploring the Frontiers of User Experience Design: VR, AR, and the Future of Interaction,” in 2023 International Conference on Computer Science and Emerging Technologies (CSET), Bangalore, India: IEEE, Oct. 2023, pp. 1–6. doi: 10.1109/CSET58993.2023.10346724.
+
+[5] S. Lima, M. F. Catapan, and J. Sasaki Zeredo, “Construction of Interfaces in Virtual Reality: a systematic review focusing on Ergonomics and User Experience,” in Symposium on Virtual and Augmented Reality, Manaus Brazil: ACM, Sep. 2024, pp. 257–260. doi: 10.1145/3691573.3691607.
+
+[6] Z. Khan, V. Chellappa, and G. Ginda, “Virtual Reality (VR) User Interfaces: Guidelines for Human Factors and Ergonomic Design,” in Proceedings of the International Conference on Industrial Engineering and Operations Management, Augsburg (Greater Munich), Germany: IEOM Society International, Jul. 2024. doi: 10.46254/EU07.20240127.
+
+[7] A. Kaur and P. G. Yammiyavar, “A comparative study of 2D and 3D mobile keypad user interaction preferences in virtual reality graphic user interfaces,” in Proceedings of the 23rd ACM Symposium on Virtual Reality Software and Technology, Gothenburg Sweden: ACM, Nov. 2017, pp. 1–2. doi: 10.1145/3139131.3141221.
+
+[8] E. Shoikova and A. Peshev, “BEST PRACTICES FOR DESIGNING USER EXPERIENCE FOR INTERNET OF THINGS AND VIRTUAL REALITY,” 2017.
+
+[9] E. S. Wall, “An empirical study of virtual reality menu interaction and design,” Apr. 2021.
+
+[10] A. Yeo, B. W. J. Kwok, A. Joshna, K. Chen, and J. S. A. Lee, “Entering the Next Dimension: A Review of 3D User Interfaces for Virtual Reality,” Electronics, vol. 13, no. 3, p. 600, Feb. 2024, doi: 10.3390/electronics13030600.

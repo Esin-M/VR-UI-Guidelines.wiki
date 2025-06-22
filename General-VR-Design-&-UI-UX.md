@@ -53,7 +53,7 @@
 
 ## 3. NUI Design Guidelines (Adapted from [3])
 
-### 3.1. Dialogue Principles
+3.1. Dialogue Principles
 
 | Guideline | Description |
 |-----------|-------------|
@@ -65,7 +65,7 @@
 | Error tolerance | If users make mistakes, the system should still deliver the intended outcome with minimal or no need for correction. |
 | Suitability for individualization | Interfaces that allow users to tailor both interaction and information presentation to suit their needs and capabilities. |
 
-### 3.2. Guidelines for Ergonomics
+3.2. Guidelines for Ergonomics
 
 | Guideline | Description |
 |-----------|-------------|
@@ -78,7 +78,7 @@
 | Specific interaction leads to a more specific affordance | Clear affordances help ensure an object is used correctly, reducing the chance of error. |
 | Choose the most intuitive actions | Even without prior guidance, users should be able to perform the right actions when using the application for the first time. |
 
-### 3.3. Gesture Guidelines
+3.3. Gesture Guidelines
 
 | Guideline | Description |
 |-----------|-------------|
@@ -121,7 +121,7 @@
 
 ## 6. Guidelines for Human Factors and Ergonomic Design (Adapted from [6])
 
-### 6.1. Performance and Interaction
+6.1. Performance and Interaction
 
 6.1.1. Achieve minimal latency, ideally around 20 ms or lower.
 
@@ -131,13 +131,13 @@
 
 6.1.4. A smaller field of view (FOV) reduces immersion and cognitive engagement and necessitates more frequent screen adjustments, while a larger FOV, though more immersive, may cause dizziness or discomfort and can cause screen distortions.
 
-### 6.2. Accessibility
+6.2. Accessibility
 
 6.2.1. Include tools for color correction, including grayscale mode, font size, visual contrast, and screen readers to facilitate users with visual impairment.
 
 6.2.2. Include live captions and support for hearing aids to help users with hearing impairments.
 
-### 6.3. Visual Fatigue
+6.3. Visual Fatigue
 
 6.3.1. Take breaks every 15 minutes to prevent fatigue.
 
@@ -167,7 +167,7 @@
 
 8.1. Bring the World to Life - Design complete and believable environments, regardless of complexity, for better immersion and enjoyment.
 
-### 8.2. Enrich with the Right Senses
+8.2. Enrich with the Right Senses
 
 8.2.1. Guide the user's attention, providing a clear sense of purpose.
 
@@ -179,7 +179,7 @@
 
 8.2.5. Use haptic feedback and consider thermoception (temperature) or mechanoreception (vibration).
 
-### 8.3. Users Avatar is the UI
+8.3. Users Avatar is the UI
 
 8.3.1. Implement tools and menus as part of the user avatar.
 
@@ -193,7 +193,7 @@
 
 8.3.6. Use gesture-based interactions to reveal menus and tools.
 
-### 8.4. Design for Personal Space with Social Connections
+8.4. Design for Personal Space with Social Connections
 
 8.4.1. Populate the environment with other characters or participants to minimize loneliness and facilitate social interaction.
 
@@ -201,7 +201,7 @@
 
 8.4.3. Set clear spaces for different levels of engagement and vulnerability.
 
-### 8.5. Design for Multitasking
+8.5. Design for Multitasking
 
 8.5.1. Provide ways for users to engage with the outside world while still being in the virtual environment
 

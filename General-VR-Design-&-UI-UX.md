@@ -123,33 +123,33 @@
 
 6.1. Performance and Interaction
 
-6.1.1. Achieve minimal latency, ideally around 20 ms or lower.
+&nbsp;&nbsp;&nbsp;&nbsp;6.1.1. Achieve minimal latency, ideally around 20 ms or lower.
 
-6.1.2. Maintain a minimum frame rate of at least 30 fps for images, 60 fps for graphics, and 90 fps for interactive content.
+&nbsp;&nbsp;&nbsp;&nbsp;6.1.2. Maintain a minimum frame rate of at least 30 fps for images, 60 fps for graphics, and 90 fps for interactive content.
 
-6.1.3. The frame rate in VR content must be synchronized with the refresh rate of the HMD to avoid dizziness and discomfort.
+&nbsp;&nbsp;&nbsp;&nbsp;6.1.3. The frame rate in VR content must be synchronized with the refresh rate of the HMD to avoid dizziness and discomfort.
 
-6.1.4. A smaller field of view (FOV) reduces immersion and cognitive engagement and necessitates more frequent screen adjustments, while a larger FOV, though more immersive, may cause dizziness or discomfort and can cause screen distortions.
+&nbsp;&nbsp;&nbsp;&nbsp;6.1.4. A smaller field of view (FOV) reduces immersion and cognitive engagement and necessitates more frequent screen adjustments, while a larger FOV, though more immersive, may cause dizziness or discomfort and can cause screen distortions.
 
 6.2. Accessibility
 
-6.2.1. Include tools for color correction, including grayscale mode, font size, visual contrast, and screen readers to facilitate users with visual impairment.
+&nbsp;&nbsp;&nbsp;&nbsp;6.2.1. Include tools for color correction, including grayscale mode, font size, visual contrast, and screen readers to facilitate users with visual impairment.
 
-6.2.2. Include live captions and support for hearing aids to help users with hearing impairments.
+&nbsp;&nbsp;&nbsp;&nbsp;6.2.2. Include live captions and support for hearing aids to help users with hearing impairments.
 
 6.3. Visual Fatigue
 
-6.3.1. Take breaks every 15 minutes to prevent fatigue.
+&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. Take breaks every 15 minutes to prevent fatigue.
 
-6.3.2. Higher dynamics in videos elevate visual fatigue. Vertical parallax induces visual fatigue. Motion parallax from head movements eases visual discomfort. Favor slow-motion parallax signals and avoid discontinuities.
+&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. Higher dynamics in videos elevate visual fatigue. Vertical parallax induces visual fatigue. Motion parallax from head movements eases visual discomfort. Favor slow-motion parallax signals and avoid discontinuities.
 
-6.3.3. Texture gradients induce fatigue. Sharp textures are perceived as unnatural depth cues. Replicate gradients that mimic real-life visual cues to provide accurate orientation information.
+&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. Texture gradients induce fatigue. Sharp textures are perceived as unnatural depth cues. Replicate gradients that mimic real-life visual cues to provide accurate orientation information.
 
-6.3.4. Decreasing the quality of 3D objects and minimizing their overlap is beneficial. Stereoscopic cue-based objects are primarily placed within the central field of vision.
+&nbsp;&nbsp;&nbsp;&nbsp;6.3.4. Decreasing the quality of 3D objects and minimizing their overlap is beneficial. Stereoscopic cue-based objects are primarily placed within the central field of vision.
 
-6.3.5. Introducing blur may increase fatigue. Apply blur carefully, ensuring it affects only background elements and not key objects of interest in the scene.
+&nbsp;&nbsp;&nbsp;&nbsp;6.3.5. Introducing blur may increase fatigue. Apply blur carefully, ensuring it affects only background elements and not key objects of interest in the scene.
 
-6.3.6. High frequency of color changes and color temperature affect fatigue. Avoid colors with frequent and sudden changes, do not use highly saturated colors. Choose colors with low luminance to minimize fatigue.
+&nbsp;&nbsp;&nbsp;&nbsp;6.3.6. High frequency of color changes and color temperature affect fatigue. Avoid colors with frequent and sudden changes, do not use highly saturated colors. Choose colors with low luminance to minimize fatigue.
 
 ## 7. Guidelines for 3D GUIs (Adapted from [7])
 
@@ -169,43 +169,43 @@
 
 8.2. Enrich with the Right Senses
 
-8.2.1. Guide the user's attention, providing a clear sense of purpose.
+&nbsp;&nbsp;&nbsp;&nbsp;8.2.1. Guide the user's attention, providing a clear sense of purpose.
 
-8.2.2. The experience should be responsive to the user's sensory capabilities.
+&nbsp;&nbsp;&nbsp;&nbsp;8.2.2. The experience should be responsive to the user's sensory capabilities.
 
-8.2.3. Avoid reliance on excessive head movement, orient the experience to the user.
+&nbsp;&nbsp;&nbsp;&nbsp;8.2.3. Avoid reliance on excessive head movement, orient the experience to the user.
 
-8.2.4. When the user is seated the placement of elements should be within a comfortable angle to the field of view.
+&nbsp;&nbsp;&nbsp;&nbsp;8.2.4. When the user is seated the placement of elements should be within a comfortable angle to the field of view.
 
-8.2.5. Use haptic feedback and consider thermoception (temperature) or mechanoreception (vibration).
+&nbsp;&nbsp;&nbsp;&nbsp;8.2.5. Use haptic feedback and consider thermoception (temperature) or mechanoreception (vibration).
 
 8.3. Users Avatar is the UI
 
-8.3.1. Implement tools and menus as part of the user avatar.
+&nbsp;&nbsp;&nbsp;&nbsp;8.3.1. Implement tools and menus as part of the user avatar.
 
-8.3.2. Avoid not having an avatar body, as it can be disorienting - hands are essential.
+&nbsp;&nbsp;&nbsp;&nbsp;8.3.2. Avoid not having an avatar body, as it can be disorienting - hands are essential.
 
-8.3.3. Provide avatar customization options like gender, body type, and skin color.
+&nbsp;&nbsp;&nbsp;&nbsp;8.3.3. Provide avatar customization options like gender, body type, and skin color.
 
-8.3.4. Allow users to look around freely without unnatural consequences and avoid attaching elements to the users' view without deliberate reason.
+&nbsp;&nbsp;&nbsp;&nbsp;8.3.4. Allow users to look around freely without unnatural consequences and avoid attaching elements to the users' view without deliberate reason.
 
-8.3.5. Utilize hand interaction for enhanced presence. Rely on hand input instead of head selection for core interactions like selection, movement, and aiming.
+&nbsp;&nbsp;&nbsp;&nbsp;8.3.5. Utilize hand interaction for enhanced presence. Rely on hand input instead of head selection for core interactions like selection, movement, and aiming.
 
-8.3.6. Use gesture-based interactions to reveal menus and tools.
+&nbsp;&nbsp;&nbsp;&nbsp;8.3.6. Use gesture-based interactions to reveal menus and tools.
 
 8.4. Design for Personal Space with Social Connections
 
-8.4.1. Populate the environment with other characters or participants to minimize loneliness and facilitate social interaction.
+&nbsp;&nbsp;&nbsp;&nbsp;8.4.1. Populate the environment with other characters or participants to minimize loneliness and facilitate social interaction.
 
-8.4.2. Allow users to control their proximity to others to ensure comfort and security.
+&nbsp;&nbsp;&nbsp;&nbsp;8.4.2. Allow users to control their proximity to others to ensure comfort and security.
 
-8.4.3. Set clear spaces for different levels of engagement and vulnerability.
+&nbsp;&nbsp;&nbsp;&nbsp;8.4.3. Set clear spaces for different levels of engagement and vulnerability.
 
 8.5. Design for Multitasking
 
-8.5.1. Provide ways for users to engage with the outside world while still being in the virtual environment
+&nbsp;&nbsp;&nbsp;&nbsp;8.5.1. Provide ways for users to engage with the outside world while still being in the virtual environment
 
-8.5.2. Anticipate the user's intent to leave the virtual environment and smooth the transition to the real world by "lifting the visor", reintroducing sound, orienting the user back to reality.
+&nbsp;&nbsp;&nbsp;&nbsp;8.5.2. Anticipate the user's intent to leave the virtual environment and smooth the transition to the real world by "lifting the visor", reintroducing sound, orienting the user back to reality.
 
 ## 9. VR Design Best Practices (Adapted from [9])
 

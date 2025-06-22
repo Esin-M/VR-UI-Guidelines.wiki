@@ -1,10 +1,6 @@
-# Home
-
 [[Home]]
-
 ---
-
-### Guidelines and Best Practices  
+[[Guidelines and Best Practices]] 
 > [[General VR Design & UI/UX]]  
 > [[VR Game Design & Development]]  
 > [[Onboarding & Learning]]  

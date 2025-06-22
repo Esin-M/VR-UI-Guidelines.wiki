@@ -1,4 +1,4 @@
-# Welcome to the VR Guidelines Wiki
+Welcome to the VR Guidelines Wiki
 
 
 

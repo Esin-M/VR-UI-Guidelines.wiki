@@ -1,5 +1,3 @@
-# General VR Design & UI/UX Principles
-
 ## 1. Oculus Rift, Leap Motion, Unity3D Manufacturers' Guidelines (Adapted from [1])
 
 1.1. Use depth tips like parallax effect of movement, relative scales and lighting effects to create immersive GUIs.

@@ -1,4 +1,4 @@
-## 1. Oculus Rift, Leap Motion, Unity3D Manufacturers' Guidelines (Adapted from [1])
+## 1. Oculus Rift, Leap Motion, Unity3D Manufacturers' Guidelines (Adapted from [[1]](#ref1))
 
 1.1. Use depth tips like parallax effect of movement, relative scales and lighting effects to create immersive GUIs.
 
@@ -38,7 +38,7 @@
 | Keep content out of peripheral areas |  |  | x |
 | Ensure virtual hands don't block important interface elements |  | x |  |
 
-## 2. Oculus Best Practices Guide (Adapted from [2])
+## 2. Oculus Best Practices Guide (Adapted from [[2]](#ref2))
 
 | Guideline | Description |
 |-----------|-------------|
@@ -51,7 +51,7 @@
 | Avatars | Design avatars with realistic proportions; ensure accurate positioning and that carried items appear correctly in the avatar without causing disorientation; predict motion and facilitate comfort by using the avatars. |
 | Rendering | Apply comfortable fonts and distances for readability; avoid visual flickering; ensure content comfort without causing disorientation; use parallax mapping to support stereoscopy and enhance immersion; implement lens correction appropriate for the headset to prevent disorientation; avoid allowing users to modify lens distortion; avoid lag and maintain consistent low latency under 20ms for optimal experience. |
 
-## 3. NUI Design Guidelines (Adapted from [3])
+## 3. NUI Design Guidelines (Adapted from [[3]](#ref3))
 
 3.1. Dialogue Principles
 
@@ -89,7 +89,7 @@
 | Ergonomics | NUI design should account for user posture and comfort to minimize fatigue during interaction. |
 | Disambiguate | Gestures must clearly show their start and end states through visual cues. |
 
-## 4. Best Practices for UX Design (Adapted from [4])
+## 4. Best Practices for UX Design (Adapted from [[4]](#ref4))
 
 4.1. Design with an understanding of users' needs, preferences, and goals. Consider different user demographics, experience, and accessibility requirements.
 
@@ -103,7 +103,7 @@
 
 4.6. Design objects to reflect real-world physics, lighting, and spatial alignment to increase realism and user immersion.
 
-## 5. Guidelines for VR Interface Design: Ergonomics and User Experience (Adapted from [5])
+## 5. Guidelines for VR Interface Design: Ergonomics and User Experience (Adapted from [[5]](#ref5))
 
 5.1. Avoid relying on 2D design principles. Tailor interfaces to support six degrees of freedom for more ergonomic and natural interactions.
 
@@ -119,7 +119,7 @@
 
 5.7. Offer clear and accessible tutorials, ideally within a "Welcome Room," to help users learn controls and navigate the VR space effectively.
 
-## 6. Guidelines for Human Factors and Ergonomic Design (Adapted from [6])
+## 6. Guidelines for Human Factors and Ergonomic Design (Adapted from [[6]](#ref6))
 
 6.1. Performance and Interaction
 
@@ -151,7 +151,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;6.3.6. High frequency of color changes and color temperature affect fatigue. Avoid colors with frequent and sudden changes, do not use highly saturated colors. Choose colors with low luminance to minimize fatigue.
 
-## 7. Guidelines for 3D GUIs (Adapted from [7])
+## 7. Guidelines for 3D GUIs (Adapted from [[7]](#ref7))
 
 7.1. Desing 3D interfaces to be as adaptive as 2D interfaces.
 
@@ -163,7 +163,7 @@
 
 7.5. Enable input control through the user's body orientation within the VR space to enhance precision.
 
-## 8. Best Practices in VR (Adapted from [8])
+## 8. Best Practices in VR (Adapted from [[8]](#ref8))
 
 8.1. Bring the World to Life - Design complete and believable environments, regardless of complexity, for better immersion and enjoyment.
 
@@ -207,7 +207,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;8.5.2. Anticipate the user's intent to leave the virtual environment and smooth the transition to the real world by "lifting the visor", reintroducing sound, orienting the user back to reality.
 
-## 9. VR Design Best Practices (Adapted from [9])
+## 9. VR Design Best Practices (Adapted from [[9]](#ref9))
 
 | Topic | Best Practices |
 |-------|----------------|
@@ -216,7 +216,7 @@
 | Ray-Casting | Ray-casting should be used when high accuracy is required. It does not cause significant fatigue or mental strain. It works best when used with a stacked menu design. |
 | Pre-attentive Processing | Vivid colors should be used to draw attention and save time. Avoid relying on colors to attract attention in the user's peripheral vision. To support color blindness, avoid using red/green, blue/purple, blue/green, and grey combinations. Larger objects should be used to indicate greater importance. Use spacing between objects to show similarity. Vertical arrangements should be used in search layouts. Common shapes with rounded and symmetrical edges should be chosen. Shapes and colors over text should convey meaning to users with low literacy, dyslexia, or vision issues. A clear distinction should be maintained between foreground elements and backgrounds. |
 
-## 10. Design Recommendations UI Design (Adapted from [10])
+## 10. Design Recommendations UI Design (Adapted from [[10]](#ref10))
 
 10.1. Design interactions by aligning the dimensionality of the input device with the virtual task. For example, 3D input devices like in-air controllers work best for 3D tasks such as pointing or grasping, while 2D tasks like typing or clicking are better suited to in-position widgets, button-based interfaces, or other constrained designs to ensure more intuitive use.
 
@@ -226,22 +226,22 @@
 
 ## References
 
-[1] S. Alves, A. Callado, and P. Juca, “Evaluation of Graphical User Interfaces Guidelines for Virtual Reality Games,” in 2020 19th Brazilian Symposium on Computer Games and Digital Entertainment (SBGames), Recife, Brazil: IEEE, Nov. 2020, pp. 71–79. doi: 10.1109/SBGames51465.2020.00020.
+<a name="ref1"></a>[1] S. Alves, A. Callado, and P. Juca, “Evaluation of Graphical User Interfaces Guidelines for Virtual Reality Games,” in 2020 19th Brazilian Symposium on Computer Games and Digital Entertainment (SBGames), Recife, Brazil: IEEE, Nov. 2020, pp. 71–79. doi: 10.1109/SBGames51465.2020.00020.
 
-[2] M. LaRocco, “Developing the ‘best practices’ of virtual reality design: industry standards at the frontier of emerging media,” J. Vis. Cult., vol. 19, no. 1, pp. 96–111, Apr. 2020, doi: 10.1177/1470412920906255.
+<a name="ref2"></a>[2] M. LaRocco, “Developing the ‘best practices’ of virtual reality design: industry standards at the frontier of emerging media,” J. Vis. Cult., vol. 19, no. 1, pp. 96–111, Apr. 2020, doi: 10.1177/1470412920906255.
 
-[3] D. Regazzoni, C. Rizzi, and A. Vitali, “Virtual Reality Applications: Guidelines to Design Natural User Interface,” in Volume 1B: 38th Computers and Information in Engineering Conference, Quebec City, Quebec, Canada: American Society of Mechanical Engineers, Aug. 2018, p. V01BT02A029. doi: 10.1115/DETC2018-85867.
+<a name="ref3"></a>[3] D. Regazzoni, C. Rizzi, and A. Vitali, “Virtual Reality Applications: Guidelines to Design Natural User Interface,” in Volume 1B: 38th Computers and Information in Engineering Conference, Quebec City, Quebec, Canada: American Society of Mechanical Engineers, Aug. 2018, p. V01BT02A029. doi: 10.1115/DETC2018-85867.
 
-[4] B. Hari Chandana, N. Shaik, and P. Chitralingappa, “Exploring the Frontiers of User Experience Design: VR, AR, and the Future of Interaction,” in 2023 International Conference on Computer Science and Emerging Technologies (CSET), Bangalore, India: IEEE, Oct. 2023, pp. 1–6. doi: 10.1109/CSET58993.2023.10346724.
+<a name="ref4"></a>[4] B. Hari Chandana, N. Shaik, and P. Chitralingappa, “Exploring the Frontiers of User Experience Design: VR, AR, and the Future of Interaction,” in 2023 International Conference on Computer Science and Emerging Technologies (CSET), Bangalore, India: IEEE, Oct. 2023, pp. 1–6. doi: 10.1109/CSET58993.2023.10346724.
 
-[5] S. Lima, M. F. Catapan, and J. Sasaki Zeredo, “Construction of Interfaces in Virtual Reality: a systematic review focusing on Ergonomics and User Experience,” in Symposium on Virtual and Augmented Reality, Manaus Brazil: ACM, Sep. 2024, pp. 257–260. doi: 10.1145/3691573.3691607.
+<a name="ref5"></a>[5] S. Lima, M. F. Catapan, and J. Sasaki Zeredo, “Construction of Interfaces in Virtual Reality: a systematic review focusing on Ergonomics and User Experience,” in Symposium on Virtual and Augmented Reality, Manaus Brazil: ACM, Sep. 2024, pp. 257–260. doi: 10.1145/3691573.3691607.
 
-[6] Z. Khan, V. Chellappa, and G. Ginda, “Virtual Reality (VR) User Interfaces: Guidelines for Human Factors and Ergonomic Design,” in Proceedings of the International Conference on Industrial Engineering and Operations Management, Augsburg (Greater Munich), Germany: IEOM Society International, Jul. 2024. doi: 10.46254/EU07.20240127.
+<a name="ref6"></a>[6] Z. Khan, V. Chellappa, and G. Ginda, “Virtual Reality (VR) User Interfaces: Guidelines for Human Factors and Ergonomic Design,” in Proceedings of the International Conference on Industrial Engineering and Operations Management, Augsburg (Greater Munich), Germany: IEOM Society International, Jul. 2024. doi: 10.46254/EU07.20240127.
 
-[7] A. Kaur and P. G. Yammiyavar, “A comparative study of 2D and 3D mobile keypad user interaction preferences in virtual reality graphic user interfaces,” in Proceedings of the 23rd ACM Symposium on Virtual Reality Software and Technology, Gothenburg Sweden: ACM, Nov. 2017, pp. 1–2. doi: 10.1145/3139131.3141221.
+<a name="ref7"></a>[7] A. Kaur and P. G. Yammiyavar, “A comparative study of 2D and 3D mobile keypad user interaction preferences in virtual reality graphic user interfaces,” in Proceedings of the 23rd ACM Symposium on Virtual Reality Software and Technology, Gothenburg Sweden: ACM, Nov. 2017, pp. 1–2. doi: 10.1145/3139131.3141221.
 
-[8] E. Shoikova and A. Peshev, “BEST PRACTICES FOR DESIGNING USER EXPERIENCE FOR INTERNET OF THINGS AND VIRTUAL REALITY,” 2017.
+<a name="ref8"></a>[8] E. Shoikova and A. Peshev, “BEST PRACTICES FOR DESIGNING USER EXPERIENCE FOR INTERNET OF THINGS AND VIRTUAL REALITY,” 2017.
 
-[9] E. S. Wall, “An empirical study of virtual reality menu interaction and design,” Apr. 2021.
+<a name="ref9"></a>[9] E. S. Wall, “An empirical study of virtual reality menu interaction and design,” Apr. 2021.
 
-[10] A. Yeo, B. W. J. Kwok, A. Joshna, K. Chen, and J. S. A. Lee, “Entering the Next Dimension: A Review of 3D User Interfaces for Virtual Reality,” Electronics, vol. 13, no. 3, p. 600, Feb. 2024, doi: 10.3390/electronics13030600.
+<a name="ref10"></a>[10] A. Yeo, B. W. J. Kwok, A. Joshna, K. Chen, and J. S. A. Lee, “Entering the Next Dimension: A Review of 3D User Interfaces for Virtual Reality,” Electronics, vol. 13, no. 3, p. 600, Feb. 2024, doi: 10.3390/electronics13030600.

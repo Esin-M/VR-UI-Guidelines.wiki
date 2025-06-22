@@ -53,22 +53,28 @@ Menu characteristic recommendations based on design priority
 
 ## 25. Menu Interfaces and Selection Techniques Guidelines (Adapted from [25])
 
-Hand Pointing with Button Press (Hand-BP), Head Pointing with Button Press (Head-BP), and Head Pointing with Dwell (Head-DW)
 
-| **Advantages** | **Disadvantages** |
-|----------------|-------------------|
-| High efficiency | High immersion |
-| Low error rate | High task load |
-| Low task load | VR sickness |
-| Fast-pace selection | High error rate |
-| Refinement |  |
-| Free of Heisenberg effect |  |
-| Hands-free |  |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+<p><strong>Hand Pointing with Button Press (Hand-BP), Head Pointing with Button Press (Head-BP), and Head Pointing with Dwell (Head-DW)</strong></p>
 
-| **Menu Type** | **Selection Method** | **Special Considerations** |
-|---------------|---------------------|---------------------------|
-| Fixed menu | Hand-BP, Head-BP, Head-DW | Midas Touch effect |
-| Handheld menu | Hand-BP, Head-BP, Head-DW | Limited number of menu items |
+Menu Type | Hand-BP | Head-BP | Head-DW
+--- | -- | -- | -- 
+Fixed menu | ✅ High efficiency<br/>✅ Low error rate<br/>✅ Low task load<br/>✅ Fast-pace selection | ✅ Refinement<br/>✅ Free of Heisenberg effect<br/>❌ VR sickness | ✅ Hands-free<br/>❌ VR sickness<br/>❌ Midas Touch effect<br/>❌ Limited number of menu items
+Handheld menu | ❌ High task load<br/>✅ High immersion | <br/>❌ VR sickness<br/>✅ High immersion | ❌ High error rate<br/>❌ VR sickness<br/>❌ Midas Touch effect<br/>❌ Limited number of menu items<br/>✅ High immersion
+
+
+<h2>Legend</h2>
+<ul>
+<li>✅ = Advantage/Positive characteristic</li>
+<li>❌ = Disadvantage/Negative characteristic</li>
+</ul>
+
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
+
 
 ## 26. Text Best Practices (Adapted from [26])
 
@@ -94,16 +100,16 @@ The figure outlines preliminary guidelines for designing information displays an
 
 ## References
 
-[20] T. Azai, M. Otsuki, F. Shibata, and A. Kimura, "Open Palm Menu: A Virtual Menu Placed in Front of the Palm," in *Proceedings of the 9th Augmented Human International Conference*, Seoul Republic of Korea: ACM, Feb. 2018, pp. 1–5. doi: 10.1145/3174910.3174929.
+[20] T. Azai, M. Otsuki, F. Shibata, and A. Kimura, "Open Palm Menu: A Virtual Menu Placed in Front of the Palm" in *Proceedings of the 9th Augmented Human International Conference*, Seoul Republic of Korea: ACM, Feb. 2018, pp. 1–5. doi: 10.1145/3174910.3174929.
 
-[21] X. Li et al., "Investigating Creation Perspectives and Icon Placement Preferences for On-Body Menus in Virtual Reality," *Proc. ACM Hum.-Comput. Interact.*, vol. 8, no. ISS, pp. 236–254, Oct. 2024, doi: 10.1145/3698136.
+[21] X. Li et al., "Investigating Creation Perspectives and Icon Placement Preferences for On-Body Menus in Virtual Reality" *Proc. ACM Hum.-Comput. Interact.*, vol. 8, no. ISS, pp. 236–254, Oct. 2024, doi: 10.1145/3698136.
 
-**[22]** X. Lou, X. A. Li, P. Hansen, and P. Du, "Hand-adaptive user interface: improved gestural interaction in virtual reality," *Virtual Real.*, vol. 25, no. 2, pp. 367–382, Jun. 2021, doi: 10.1007/s10055-020-00461-7.
+**[22]** X. Lou, X. A. Li, P. Hansen, and P. Du, "Hand-adaptive user interface: improved gestural interaction in virtual reality" *Virtual Real.*, vol. 25, no. 2, pp. 367–382, Jun. 2021, doi: 10.1007/s10055-020-00461-7.
 
-[23] I. Lediaeva and J. J. L. Jr, "Evaluation of Body-Referenced Graphical Menus in Virtual Environments," 2020, doi: https://doi.org/10.20380/GI2020.31.
+[23] I. Lediaeva and J. J. L. Jr, "Evaluation of Body-Referenced Graphical Menus in Virtual Environments" 2020, doi: https://doi.org/10.20380/GI2020.31.
 
-[24] J. Wentzel, M. Lakier, J. Hartmann, F. Shazib, G. Casiez, and D. Vogel, "A Comparison of Virtual Reality Menu Archetypes: Raycasting, Direct Input, and Marking Menus," *IEEE Trans. Vis. Comput. Graph.*, pp. 1–15, 2024, doi: 10.1109/TVCG.2024.3420236.
+[24] J. Wentzel, M. Lakier, J. Hartmann, F. Shazib, G. Casiez, and D. Vogel, "A Comparison of Virtual Reality Menu Archetypes: Raycasting, Direct Input, and Marking Menus" *IEEE Trans. Vis. Comput. Graph.*, pp. 1–15, 2024, doi: 10.1109/TVCG.2024.3420236.
 
-[25] Y. Wang, Y. Hu, and Y. Chen, "An experimental investigation of menu selection for immersive virtual environments: fixed versus handheld menus," *Virtual Real.*, vol. 25, no. 2, pp. 409–419, Jun. 2021, doi: 10.1007/s10055-020-00464-4.
+[25] Y. Wang, Y. Hu, and Y. Chen, "An experimental investigation of menu selection for immersive virtual environments: fixed versus handheld menus" *Virtual Real.*, vol. 25, no. 2, pp. 409–419, Jun. 2021, doi: 10.1007/s10055-020-00464-4.
 
-[26] T. Dingler, K. Kunze, and B. Outram, "VR Reading UIs: Assessing Text Parameters for Reading in VR," in *Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems*, Montreal QC Canada: ACM, Apr. 2018, pp. 1–6. doi: 10.1145/3170427.3188695.
+[26] T. Dingler, K. Kunze, and B. Outram, "VR Reading UIs: Assessing Text Parameters for Reading in VR" in *Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems*, Montreal QC Canada: ACM, Apr. 2018, pp. 1–6. doi: 10.1145/3170427.3188695.

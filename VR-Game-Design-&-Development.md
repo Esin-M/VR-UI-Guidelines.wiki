@@ -1,53 +1,55 @@
-# VR Game Design & Development - Research Papers
 
-## 11. Guidelines for VR Games (Adapted from [11])
+## 11. Guidelines for VR Games (Adapted from [[11]](#ref11))
 
-### 11.1. Perceptual Design Guidelines
-11.1.1. Use visual or auditory attraction points to get the attention of the user.
+11.1. Perceptual Design Guidelines
 
-11.1.2. Account for individual differences by including both new and experienced VR users in playtesting.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.1. Use visual or auditory attraction points to get the attention of the user.
 
-11.1.3. Use visual illusions on models while minimizing polygon count for performance efficiency.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.2. Account for individual differences by including both new and experienced VR users in playtesting.
 
-11.1.4. To convey depth effectively in a scene, use depth cues. Elements like visual style, the level of realism, and the field of view significantly influence how these cues are perceived. Auditory, haptic or visual cues can be used.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.3. Use visual illusions on models while minimizing polygon count for performance efficiency.
 
-11.1.5. Use colors to evoke different emotions. For example, red for danger, green for hazards, and blue for safety.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.4. To convey depth effectively in a scene, use depth cues. Elements like visual style, the level of realism, and the field of view significantly influence how these cues are perceived. Auditory, haptic or visual cues can be used.
 
-11.1.6. Provide consistency for sensory cues. For example, gunshot animation with matching sound or haptic feedback
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.5. Use colors to evoke different emotions. For example, red for danger, green for hazards, and blue for safety.
 
-11.1.7. Scale environments to influence user emotions, smaller spaces feel intense, while larger ones feel calming.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.6. Provide consistency for sensory cues. For example, gunshot animation with matching sound or haptic feedback
 
-11.1.8. Use binaural audio and differentiate indoor vs. outdoor sounds to facilitate immersion.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.7. Scale environments to influence user emotions, smaller spaces feel intense, while larger ones feel calming.
 
-### 11.2. Interactional Design Guidelines
-11.2.1. Design interactions that align with real-world behaviors.
+&nbsp;&nbsp;&nbsp;&nbsp;11.1.8. Use binaural audio and differentiate indoor vs. outdoor sounds to facilitate immersion.
 
-11.2.2. Maintain consistent interaction patterns across all game levels to support player orientation.
+11.2. Interactional Design Guidelines
 
-11.2.3. Use clear, noticeable signifiers to guide interaction, but avoid cluttering the interface with too many cues.
+&nbsp;&nbsp;&nbsp;&nbsp;11.2.1. Design interactions that align with real-world behaviors.
 
-11.2.4. Apply constraints thoughtfully to help guide user behavior. They can be either realistic or unrealistic.
+&nbsp;&nbsp;&nbsp;&nbsp;11.2.2. Maintain consistent interaction patterns across all game levels to support player orientation.
 
-11.2.5. Provide feedback to confirm actions but avoid excessive use that could overwhelm the player.
+&nbsp;&nbsp;&nbsp;&nbsp;11.2.3. Use clear, noticeable signifiers to guide interaction, but avoid cluttering the interface with too many cues.
 
-### 11.3. Navigational Design Guidelines
-11.3.1. Choose the appropriate navigation method early in the game design process.
+&nbsp;&nbsp;&nbsp;&nbsp;11.2.4. Apply constraints thoughtfully to help guide user behavior. They can be either realistic or unrealistic.
 
-11.3.2. Conduct playtests with both new and experienced VR users to identify and reduce motion sickness, as its effects vary between individuals.
+&nbsp;&nbsp;&nbsp;&nbsp;11.2.5. Provide feedback to confirm actions but avoid excessive use that could overwhelm the player.
 
-11.3.3. Design levels at the reach of the player. For larger areas, implement teleportation or steering methods. Consider the physical effort of walking-in-place and the tracking area for the real walking method.
+11.3. Navigational Design Guidelines
 
-11.3.4. Incorporate fade-in and fade-out effects during teleportation to reduce disorientation.
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.1. Choose the appropriate navigation method early in the game design process.
 
-11.3.5. Add signifiers (such as beams, arrows, or squares) to guide users to teleportation targets.
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.2. Conduct playtests with both new and experienced VR users to identify and reduce motion sickness, as its effects vary between individuals.
 
-11.3.6. Use rotational constraints in steering methods to reduce motion sickness.
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.3. Design levels at the reach of the player. For larger areas, implement teleportation or steering methods. Consider the physical effort of walking-in-place and the tracking area for the real walking method.
 
-11.3.7. Maintain constant movement speed and apply quick acceleration/deceleration only at the start and end of the navigation to avoid motion sickness.
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.4. Incorporate fade-in and fade-out effects during teleportation to reduce disorientation.
+
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.5. Add signifiers (such as beams, arrows, or squares) to guide users to teleportation targets.
+
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.6. Use rotational constraints in steering methods to reduce motion sickness.
+
+&nbsp;&nbsp;&nbsp;&nbsp;11.3.7. Maintain constant movement speed and apply quick acceleration/deceleration only at the start and end of the navigation to avoid motion sickness.
 
 ---
 
-## 12. VR Game Design: Pillars of Universal Design (Adapted from [12])
+## 12. VR Game Design: Pillars of Universal Design (Adapted from [[12]](#ref12))
 
 12.1. **Equitable Use** - Designers must consider individuals with motor, cognitive, visual, auditory, or speech impairments from the start of a project.
 
@@ -65,7 +67,7 @@
 
 ---
 
-## 13. UI Best Practices for VR Unity Games (Adapted from [13])
+## 13. UI Best Practices for VR Unity Games (Adapted from [[13]](#ref13))
 
 13.1. Intuitive menus, responsive buttons, and spatial cues can guide users within the virtual environment.
 
@@ -75,7 +77,6 @@
 
 13.4. A minimalist UI approach, which emphasizes functionality over decorative elements, is recommended for Unity VR games, promoting intuitive interaction and easier access to content.
 
-### Key Findings
 
 | Finding | Description |
 |---------|-------------|
@@ -86,42 +87,44 @@
 
 ---
 
-## 14. Best Practices for VR Games (Adapted from [14])
+## 14. Best Practices for VR Games (Adapted from [[14]](#ref14))
 
-### 14.1. For Authenticity
+14.1. For Authenticity
 14.1.1. Define the scope of the experience and ensure that authenticity directly supports the intended learning outcomes.
 
-14.1.2. Involve experts in the relevant field to shape the design and guide the learning objectives.
+&nbsp;&nbsp;&nbsp;&nbsp;14.1.2. Involve experts in the relevant field to shape the design and guide the learning objectives.
 
-14.1.3. Control cognitive load by tailoring the complexity of the VR experience to the learning goals.
+&nbsp;&nbsp;&nbsp;&nbsp;14.1.3. Control cognitive load by tailoring the complexity of the VR experience to the learning goals.
 
-14.1.4. Take advantage of the capabilities of VR to create both authentic environments and actions that increase the sense of presence and user control.
+&nbsp;&nbsp;&nbsp;&nbsp;14.1.4. Take advantage of the capabilities of VR to create both authentic environments and actions that increase the sense of presence and user control.
 
-14.1.5. A realistic and engaging storyline can both motivate users to engage with the experience and facilitate learning within the game.
+&nbsp;&nbsp;&nbsp;&nbsp;14.1.5. A realistic and engaging storyline can both motivate users to engage with the experience and facilitate learning within the game.
 
-### 14.2. For Interactivity
-14.2.1. VR design promotes high engagement with the content and supports embodied learning.
+14.2. For Interactivity
 
-14.2.2. Providing varied interaction with the content allows for effective manipulation and exploration.
+&nbsp;&nbsp;&nbsp;&nbsp;14.2.1. VR design promotes high engagement with the content and supports embodied learning.
 
-14.2.3. Ensure that interaction serves a clear educational purpose.
+&nbsp;&nbsp;&nbsp;&nbsp;14.2.2. Providing varied interaction with the content allows for effective manipulation and exploration.
 
-14.2.4. Topics involving spatial understanding or relationships in 3D space are well-suited to VR's immersive environment.
+&nbsp;&nbsp;&nbsp;&nbsp;14.2.3. Ensure that interaction serves a clear educational purpose.
 
-14.2.5. The 3D nature of VR helps users practice and develop spatial abilities, regardless of their prior experience.
+&nbsp;&nbsp;&nbsp;&nbsp;14.2.4. Topics involving spatial understanding or relationships in 3D space are well-suited to VR's immersive environment.
 
-### 14.3. For Collaboration
-14.3.1. Distribute information so all players can contribute meaningfully, encouraging interdependence and enhancing both engagement and enjoyment.
+&nbsp;&nbsp;&nbsp;&nbsp;14.2.5. The 3D nature of VR helps users practice and develop spatial abilities, regardless of their prior experience.
 
-14.3.2. Collaborative problem-solving in VR supports learning across diverse backgrounds and experience levels.
+14.3. For Collaboration
 
-14.3.3. VR collaboration allows for visible interaction, enabling learners and educators to reflect on and analyze group problem-solving processes.
+&nbsp;&nbsp;&nbsp;&nbsp;14.3.1. Distribute information so all players can contribute meaningfully, encouraging interdependence and enhancing both engagement and enjoyment.
 
-14.3.4. Dividing roles in collaborative VR helps reduce individual cognitive load by allowing players to share complex tasks.
+&nbsp;&nbsp;&nbsp;&nbsp;14.3.2. Collaborative problem-solving in VR supports learning across diverse backgrounds and experience levels.
+
+&nbsp;&nbsp;&nbsp;&nbsp;14.3.3. VR collaboration allows for visible interaction, enabling learners and educators to reflect on and analyze group problem-solving processes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;14.3.4. Dividing roles in collaborative VR helps reduce individual cognitive load by allowing players to share complex tasks.
 
 ---
 
-## 15. Movement Best Practices (Adapted from [15])
+## 15. Movement Best Practices (Adapted from [[15]](#ref15))
 
 15.1. Guide the player to points of interest to ease the feeling of getting lost and maintain a sense of exploration.
 
@@ -137,12 +140,12 @@
 
 ---
 
-## 16. Avatar Guidelines for Accessibility (Adapted from [16])
+## 16. Avatar Guidelines for Accessibility (Adapted from [[16]](#ref16))
 
-### Guideline G0. Support Disability Representation in Social VR Avatars
+Guideline G0. Support Disability Representation in Social VR Avatars
 Around 1.3 billion people globally experience significant disabilities, making up about 16% of the world population. It's vital to ensure PWD (People with Disabilities) are represented in emerging platforms like social VR, especially where avatars are used.
 
-### G1. Avatar Body Appearance
+G1. Avatar Body Appearance
 
 | Guideline | Description |
 |-----------|-------------|
@@ -151,7 +154,7 @@ Around 1.3 billion people globally experience significant disabilities, making u
 | G1.3 Make sure human avatars emphasize the "humanity" rather than the "disability" aspect of identity | Offer human avatar options in social VR applications whenever possible. |
 | G1.4 Include non-human avatar options to support stigma-free identity expression | In addition to human avatars, platforms should offer non-human options so users can express themselves freely. |
 
-### G2. Dynamics
+G2. Dynamics
 
 | Guideline | Description |
 |-----------|-------------|
@@ -159,7 +162,7 @@ Around 1.3 billion people globally experience significant disabilities, making u
 | G2.2 Enable facial expression animations to deliver invisible status | Avatar systems should support a range of facial expressions, allowing users to communicate emotions and potentially reveal invisible disabilities. |
 | G2.3 Focus on equal access and function over strict realism | VR platforms should ensure consistent functionality across avatars, regardless of disability-related features or behaviors. |
 
-### G3. Assistive Technology Design
+G3. Assistive Technology Design
 
 | Guideline | Description |
 |-----------|-------------|
@@ -169,14 +172,14 @@ Around 1.3 billion people globally experience significant disabilities, making u
 | G3.4 Allow dynamic interactions with assistive technology to demonstrate the liveliness of PWD | VR systems should allow users to interact with their assistive tools in lifelike ways that reflect real-world functionality and user experience. |
 | G3.5 Make sure assistive technologies do not overshadow the avatar body | Assistive devices should fit the body size rather than overpowering the body. |
 
-### G4. Peripherals
+G4. Peripherals
 
 | Guideline | Description |
 |-----------|-------------|
 | G4.1 Provide suitable icons, logos, and slogans that reflect disability communities | Users should be able to add well-known icons and slogans to their avatars that represent different disability groups and affirm their identity. |
 | G4.2 Use the avatar's surroundings to present disabilities | Developers should use the avatar's surrounding elements to express disability, especially for those with invisible conditions. |
 
-### G5. Interface
+G5. Interface
 
 | Guideline | Description |
 |-----------|-------------|
@@ -186,7 +189,7 @@ Around 1.3 billion people globally experience significant disabilities, making u
 
 ---
 
-## 17. Best Practices to Minimize Addiction in VR (Adapted from [17])
+## 17. Best Practices to Minimize Addiction in VR (Adapted from [[17]](#ref17))
 
 17.1. Use nudge to encourage the player to take breaks without interfering with immersion.
 
@@ -210,33 +213,33 @@ Around 1.3 billion people globally experience significant disabilities, making u
 
 ## References
 
-[11] G. Çatak, S. Zafer Masalci, and S. Şenyer, “A Guideline Study For Designing Virtual Reality
-Games,” AJIT-E Online Acad. J. Inf. Technol., vol. 11, no. 43, pp. 12–36, Dec. 2020, doi:
+<a name="ref11"></a>[[11]](https://www.researchgate.net/publication/348195955_A_Guideline_Study_For_Designing_Virtual_Reality_Games) G. Çatak, S. Zafer Masalci, and S. Şenyer, “A Guideline Study For Designing Virtual Reality
+Games” AJIT-E Online Acad. J. Inf. Technol., vol. 11, no. 43, pp. 12–36, Dec. 2020, doi:
 10.5824/ajite.2020.04.001.x.
 
-[12] M. Dombrowski, P. A. Smith, A. Manero, and J. Sparkman, “Designing Inclusive Virtual Reality
-Experiences,” in Virtual, Augmented and Mixed Reality. Multimodal Interaction, vol. 11574,
+<a name="ref12"></a>[[12]](https://www.researchgate.net/publication/334344339_Designing_Inclusive_Virtual_Reality_Experiences) M. Dombrowski, P. A. Smith, A. Manero, and J. Sparkman, “Designing Inclusive Virtual Reality
+Experiences” in Virtual, Augmented and Mixed Reality. Multimodal Interaction, vol. 11574,
 J. Y. C. Chen and G. Fragomeni, Eds., in Lecture Notes in Computer Science, vol. 11574. ,
 Cham: Springer International Publishing, 2019, pp. 33–43. doi: 10.1007/978-3-030-21607-
 8_3.
 
-[13] B. Anuyahong, “Exploring the Impact of User Interface Design on User Experience in Unity
-VR Games,” 2023, doi: 10.26438/ijsrcse.
+<a name="ref13"></a>[[13]](https://ijsrcse.isroset.org/index.php/j/article/view/535) B. Anuyahong, “Exploring the Impact of User Interface Design on User Experience in Unity
+VR Games” 2023, doi: 10.26438/ijsrcse.
 
-[14] A. Wang, M. Thompson, C. Uz-Bilgin, and E. Klopfer, “Authenticity, Interactivity, and
-Collaboration in Virtual Reality Games: Best Practices and Lessons Learned,” Front. Virtual
+<a name="ref14"></a>[[14]](https://www.researchgate.net/publication/355200358_Authenticity_Interactivity_and_Collaboration_in_Virtual_Reality_Games_Best_Practices_and_Lessons_Learned) A. Wang, M. Thompson, C. Uz-Bilgin, and E. Klopfer, “Authenticity, Interactivity, and
+Collaboration in Virtual Reality Games: Best Practices and Lessons Learned” Front. Virtual
 Real., vol. 2, p. 734083, Oct. 2021, doi: 10.3389/frvir.2021.734083.
 
-[15] L. Ap Cenydd and C. J. Headleand, “Movement Modalities in Virtual Reality: A Case Study
-from Ocean Rift Examining the Best Practices in Accessibility, Comfort, and Immersion,” IEEE
+<a name="ref15"></a>[[15]](https://www.researchgate.net/publication/330061625_Movement_Modalities_in_Virtual_Reality_A_Case_Study_from_Ocean_Rift_Examining_the_Best_Practices_in_Accessibility_Comfort_and_Immersion) L. Ap Cenydd and C. J. Headleand, “Movement Modalities in Virtual Reality: A Case Study
+from Ocean Rift Examining the Best Practices in Accessibility, Comfort, and Immersion” IEEE
 Consum. Electron. Mag., vol. 8, no. 1, pp. 30–35, Jan. 2019, doi:
 10.1109/MCE.2018.2867971.
 
-[16] K. Zhang et al., “Inclusive Avatar Guidelines for People with Disabilities: Supporting Disability
-Representation in Social Virtual Reality,” Feb. 13, 2025, arXiv: arXiv:2502.09811. doi:
+<a name="ref16"></a>[[16]](https://www.researchgate.net/publication/389056157_Inclusive_Avatar_Guidelines_for_People_with_Disabilities_Supporting_Disability_Representation_in_Social_Virtual_Reality) K. Zhang et al., “Inclusive Avatar Guidelines for People with Disabilities: Supporting Disability
+Representation in Social Virtual Reality” Feb. 13, 2025, arXiv: arXiv:2502.09811. doi:
 10.48550/arXiv.2502.09811.
 
-[17] F. D. Puspitasari and L.-H. Lee, “Review of Persuasive User Interface as Strategy for
-Technology Addiction in Virtual Environments,” in 2022 IEEE International Symposium on
+<a name="ref17"></a>[[17]](https://www.researchgate.net/publication/366347546_Review_of_Persuasive_User_Interface_as_Strategy_for_Technology_Addiction_in_Virtual_Environments) F. D. Puspitasari and L.-H. Lee, “Review of Persuasive User Interface as Strategy for
+Technology Addiction in Virtual Environments” in 2022 IEEE International Symposium on
 Mixed and Augmented Reality Adjunct (ISMAR-Adjunct), Singapore, Singapore: IEEE, Oct.
 2022, pp. 44–54. doi: 10.1109/ISMAR-Adjunct57072.2022.00019.

@@ -62,7 +62,7 @@ Menu characteristic recommendations based on design priority
 Menu Type | Hand-BP | Head-BP | Head-DW
 --- | -- | -- | -- 
 Fixed menu | ✅ High efficiency<br/>✅ Low error rate<br/>✅ Low task load<br/>✅ Fast-pace selection | ✅ Refinement<br/>✅ Free of Heisenberg effect<br/>❌ VR sickness | ✅ Hands-free<br/>❌ VR sickness<br/>❌ Midas Touch effect<br/>❌ Limited number of menu items
-Handheld menu | ❌ High task load<br/>✅ High immersion | <br/>❌ VR sickness<br/>✅ High immersion | ❌ High error rate<br/>❌ VR sickness<br/>❌ Midas Touch effect<br/>❌ Limited number of menu items<br/>✅ High immersion
+Handheld menu | ❌ High task load<br/>✅ High immersion | ❌ VR sickness<br/>✅ High immersion | ❌ High error rate<br/>❌ VR sickness<br/>❌ Midas Touch effect<br/>❌ Limited number of menu items<br/>✅ High immersion
 
 
 <h2>Legend</h2>

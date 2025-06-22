@@ -24,19 +24,19 @@
 
 1.12. Avoid pinning UIs to the user's view to prevent discomfort; if necessary, implement delayed following behavior.
 
-| Feature | Description | Oculus | Unity | Leap Motion |
-|---------|-------------|--------|-------|-------------|
-| Include depth cues |  | x | x |  |
-| Comfortable viewing distance | 0.5m to 1m |  |  |  |
-| Integrate interface into the user's surroundings or avatar |  | x | x |  |
-| Use clear and legible text in the UI |  | x | x |  |
-| Surround the user with the interface |  | x | x |  |
-| Provide visual feedback on interactive elements |  | x |  |  |
-| Implement wearable menus |  | x |  |  |
-| Maintain appropriate size and spacing for interactive elements |  | x |  |  |
-| Avoid pinning the UI in front of the user |  | x |  |  |
-| Keep content out of peripheral areas |  | x |  |  |
-| Ensure virtual hands don't block important interface elements |  |  |  | x |
+| Feature | Oculus | Unity | Leap Motion |
+|---------|--------|-------|-------------|
+| Include depth cues | x |  | x |
+| Comfortable viewing distance | 0.5m to 1m |  |  |
+| Integrate interface into the user's surroundings or avatar | x | x |  |
+| Use clear and legible text in the UI | x | x |  |
+| Surround the user with the interface | x | x |  |
+| Provide visual feedback on interactive elements |  |  | x |
+| Implement wearable menus |  |  | x |
+| Maintain appropriate size and spacing for interactive elements |  |  | x |
+| Avoid pinning the UI in front of the user |  | x |  |
+| Keep content out of peripheral areas |  |  | x |
+| Ensure virtual hands don't block important interface elements |  | x |  |
 
 ## 2. Oculus Best Practices Guide (Adapted from [2])
 

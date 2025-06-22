@@ -27,12 +27,9 @@ Implement wearable menus |   | x |   |  
 Maintain appropriate size and spacing for interactive elements |   | x |   |  
 Avoid pinning the UI in front of the user |   | x |   |  
 Keep content out of peripheral areas |   | x |   |  
-Ensure virtual hands don't block important interface elements |   | x |   |  
+Ensure virtual hands don't block important interface elements |   |   |   | x
 
 
-<h2>10. Design Recommendations UI Design (Adapted from [10])</h2>
-<p>10.1. Design interactions by aligning the dimensionality of the input device with the virtual task. For example, 3D input devices like in-air controllers work best for 3D tasks such as pointing or grasping, while 2D tasks like typing or clicking are better suited to in-position widgets, button-based interfaces, or other constrained designs to ensure more intuitive use.</p>
-<p>10.2. To prevent frustration or distraction, limit unnecessary motion by reducing degrees of freedom. For instance, when performing a 2D task using a 3D controller, constrain the interaction to a single plane or axis to improve effectiveness.</p>
-<p>10.3. There is no best solution for VR interaction. The most effective technique depends on the task. It is important to assess the requirements and choose suitable or hybrid methods, such as combining in-air controllers for selection with voice commands for text input.</p></body></html><!--EndFragment-->
+<h2>3. NUI Design Guidelines (Adapted from [3])</h2></body></html><!--EndFragment-->
 </body>
 </html>
